@@ -3,8 +3,6 @@ spring:
     aws:
       secretsmanager:
         enabled: true
-      region:
-        static: ${AWS_REGION:eu-west-1}
 
 pdm:
   base-url: ${aws-secretsmanager:/pdm-orchestration/pdm-base-url}

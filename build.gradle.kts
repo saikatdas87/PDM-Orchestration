@@ -9,7 +9,7 @@ group = "com.pdm"
 version = "0.0.1-SNAPSHOT"
 
 java {
-    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+    toolchain { languageVersion = JavaLanguageVersion.of(22) }
 }
 
 repositories {
@@ -26,7 +26,7 @@ dependencies {
     implementation("io.awspring.cloud:spring-cloud-aws-starter-secrets-manager:3.2.1")
 
     testImplementation("org.springframework.boot:spring-boot-starter-test")
-    testImplementation("io.mockk:mockk:1.13.11")
+    testImplementation("io.mockk:mockk:1.13.17")
     testImplementation("com.ninja-squad:springmockk:4.0.2")
 }
 

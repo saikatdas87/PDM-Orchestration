@@ -15,3 +15,7 @@ spring:
   threads:
     virtual:
       enabled: true
+  cloud:
+    aws:
+      region:
+        static: ${AWS_REGION:eu-west-1}
